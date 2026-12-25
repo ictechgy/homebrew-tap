@@ -1,8 +1,8 @@
 class Cartograph < Formula
   desc "Queryable dependency graph for Swift and iOS codebases, built on IndexStoreDB"
   homepage "https://github.com/ictechgy/cartograph"
-  url "https://github.com/ictechgy/cartograph/releases/download/0.30.0/cartograph-0.30.0-macos-universal.tar.gz"
-  sha256 "1f854a136e5f09d3ef013d58754e70ee77345c6da77ae6881141029467fbbae8"
+  url "https://github.com/ictechgy/cartograph/releases/download/0.31.0/cartograph-0.31.0-macos-universal.tar.gz"
+  sha256 "1211717b15622d14c8c3b74e20dc76bdb294f1700b2e312cecef2470f2306483"
   license "MIT"
 
   depends_on macos: :sonoma
